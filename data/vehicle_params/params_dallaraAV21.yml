@@ -1,0 +1,95 @@
+---
+vehicle_params:
+  m: 762.0  # vehicle mass in kg  ==> Mass
+  rho: 1.225  # air density in kg / m^3
+  C_D_A: 0.88  # drag area coefficient (c*A) ==> Drag Coefficient
+  C_Lf_A: 1.68  # front lift area coefficient ==> Front Lift Coefficient
+  C_Lr_A: 2.23  # rear lift area coefficient ==> Rear Lift Coefficient
+  h: 0.20  # height of center of mass in m ==> Center of Mass
+  w: 3.115  # wheelbase in m   ==> Wheelbase
+  a: 1.71325  # longitudinal distance of the center of mass in m
+  b: 1.40175  # longitudinal distance of the center of mass in m
+  T: 0.80  # vehicle track in m
+  # Tf: 0.80295 # front track in m
+  # Tr: 0.75525 # rear track in m
+  epsilon: 0.775  # roll stiffness ratio 侧倾刚度比 ==> 由多个参数计算得出
+  gamma: 0.82  # braking ration F_xf / F_xr
+  # gamma: 0.82  # 制动时前轴分配比例
+  # gamma: 1.22  # 加速时后轴分配比例
+  P_max: 330000  # power in W
+  delta_max: 1.7453  # maximum steering angle in rad ==> Max Steering Angle
+  v_max: 80  # maximum velocity in m/s
+  total_width: 1.92  # total width in m
+  total_length: 5.23  # total length in m
+
+tire_params:
+  p_Cx_1: 2.0  # longitudinal shape factor
+  p_Dx_1: 1.7168  # max longitudinal friction coefficient
+  p_Dx_2: -0.289  # longitudinal friction load dependency factor
+  p_Ex_1: 0.6975  # longitudinal curvature factor
+  p_Kx_1: 63.75  # max longitudinal stiffness coefficient
+  p_Kx_3: 0.2891  # max longitudinal stiffness coefficient
+  lambda_mu_x: 0.93  # longitudinal scaling factor
+  p_Cy_1: 1.603  # lateral shape factor
+  p_Dy_1: 1.654  # max lateral friction coefficient
+  p_Dy_2: -0.1783  # lateral friction load dependency factor
+  p_Ey_1: -1.409  # lateral curvature factor
+  p_Ky_1: -53.05  # max lateral stiffness coefficient
+  p_Ky_2: 4.1265  # max lateral stiffness coefficient
+  lambda_mu_y: 0.84  # lateral scaling factor
+  N_0: 3114  # nominal load
+  N_max: 20000  # maximum allowed wheel load
+  kappa_max: 1.5  # maximum longitudinal slip
+  lambda_max: 1.6  # maximum longitudinal slip
+
+
+veh_params:
+  v_max: 80.0
+  length: 5.23
+  width: 1.92
+  mass: 760.0
+  dargcoeff: 1.194
+  curvlim: 0.12
+  g: 9.81
+
+vehicle_params_minitime:
+  wheelbase: 1.60
+  wheelbase_front: 1.71325
+  wheelbase_rear: 1.40175
+  track_width_front: 1.5
+  track_width_rear: 1.4
+  cog_z: 0.32
+  I_z: 700.0
+  liftcoeff_front: 1.68
+  liftcoeff_rear: 2.23
+  k_brake_front: 0.55
+  k_drive_front: 0.0
+  k_roll: 0.55
+  t_delta: 0.2
+  t_drive: 0.05
+  t_brake: 0.05
+  power_max: 330000.0
+  f_drive_max: 30000.0
+  f_brake_max: 9500.0
+  delta_max: 0.34
+  
+tire_params_minitime:
+  c_roll: 0.03
+  f_z0: 3000.0
+  B_front: 14.0
+  C_front: 1.5
+  eps_front: -0.1
+  E_front: -0.1
+  B_rear: 20.0
+  C_rear: -0.1
+  eps_rear: -0.1
+  E_rear: -0.2
+
+optim_opts_mintime:
+  width_opt_l: 1.1
+  width_opt_r: 1.1
+  penalty_delta: 10.0
+  penalty_F: 0.00
+  mue: 0.8
+  n_gauss: 5
+  dn: 0.25
