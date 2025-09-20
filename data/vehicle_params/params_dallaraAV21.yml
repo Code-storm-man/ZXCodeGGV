@@ -22,23 +22,44 @@ vehicle_params:
   total_width: 1.92  # total width in m
   total_length: 5.23  # total length in m
 
+# tire_params:
+#   p_Cx_1: 2.0  # longitudinal shape factor
+#   p_Dx_1: 1.7168  # max longitudinal friction coefficient
+#   p_Dx_2: -0.289  # longitudinal friction load dependency factor
+#   p_Ex_1: 0.6975  # longitudinal curvature factor
+#   p_Kx_1: 63.75  # max longitudinal stiffness coefficient
+#   p_Kx_3: 0.2891  # max longitudinal stiffness coefficient
+#   lambda_mu_x: 0.93  # longitudinal scaling factor
+#   p_Cy_1: 1.603  # lateral shape factor
+#   p_Dy_1: 1.654  # max lateral friction coefficient
+#   p_Dy_2: -0.1783  # lateral friction load dependency factor
+#   p_Ey_1: -1.409  # lateral curvature factor
+#   p_Ky_1: -53.05  # max lateral stiffness coefficient
+#   p_Ky_2: 4.1265  # max lateral stiffness coefficient
+#   lambda_mu_y: 0.84  # lateral scaling factor
+#   N_0: 3114  # nominal load
+#   N_max: 20000  # maximum allowed wheel load
+#   kappa_max: 1.5  # maximum longitudinal slip
+#   lambda_max: 1.6  # maximum longitudinal slip
+
+
 tire_params:
-  p_Cx_1: 2.0  # longitudinal shape factor
-  p_Dx_1: 1.7168  # max longitudinal friction coefficient
-  p_Dx_2: -0.289  # longitudinal friction load dependency factor
-  p_Ex_1: 0.6975  # longitudinal curvature factor
-  p_Kx_1: 63.75  # max longitudinal stiffness coefficient
-  p_Kx_3: 0.2891  # max longitudinal stiffness coefficient
-  lambda_mu_x: 0.93  # longitudinal scaling factor
-  p_Cy_1: 1.603  # lateral shape factor
-  p_Dy_1: 1.654  # max lateral friction coefficient
-  p_Dy_2: -0.1783  # lateral friction load dependency factor
-  p_Ey_1: -1.409  # lateral curvature factor
-  p_Ky_1: -53.05  # max lateral stiffness coefficient
-  p_Ky_2: 4.1265  # max lateral stiffness coefficient
-  lambda_mu_y: 0.84  # lateral scaling factor
+  p_Cx_1: 1.6144  # longitudinal shape factor
+  p_Dx_1: 2.2345  # max longitudinal friction coefficient
+  p_Dx_2: -0.25554  # longitudinal friction load dependency factor
+  p_Ex_1: 0.2833  # longitudinal curvature factor
+  p_Kx_1: 51.67  # max longitudinal stiffness coefficient
+  p_Kx_3: 0.2546  # max longitudinal stiffness coefficient
+  lambda_mu_x: 1  # longitudinal scaling factor
+  p_Cy_1: 1.5998  # lateral shape factor
+  p_Dy_1: 1.9745  # max lateral friction coefficient
+  p_Dy_2: -0.4787  # lateral friction load dependency factor
+  p_Ey_1: -0.17632  # lateral curvature factor
+  p_Ky_1: -44.68  # max lateral stiffness coefficient
+  p_Ky_2: 2.269  # max lateral stiffness coefficient
+  lambda_mu_y: 1  # lateral scaling factor
   N_0: 3114  # nominal load
-  N_max: 20000  # maximum allowed wheel load
+  N_max: 10241.6  # maximum allowed wheel load
   kappa_max: 1.5  # maximum longitudinal slip
   lambda_max: 1.6  # maximum longitudinal slip
 
